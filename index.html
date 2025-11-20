@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusDrive - The Future of Driving is Here</title>
+    <meta name="description" content="Premium electric vehicle subscription service. Zero emissions, zero commitment. Join the future of driving.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300D1FF'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z'/%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">Zero Emissions. Zero Commitment.</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <span class="waitlist-text">Current Waitlist: <span class="highlight">14 Days</span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <i class="fas fa-car-side"></i>
+                        <span>NexusDrive</span>
+                    </div>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#models">Models</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#how-it-works">How It Works</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pricing">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#faq">FAQ</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c0fd273d2c6d9a064f3ae35579b2bbdf&profile_id=165&oauth2_token_id=57447761" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h1 class="hero-title">The Future of Driving is Here</h1>
+                        <p class="hero-subtitle">Experience premium electric vehicles with flexible subscription plans. No long-term commitments, just pure driving pleasure.</p>
+                        <div class="hero-buttons">
+                            <a href="#models" class="btn btn-primary btn-lg me-3">Explore Models</a>
+                            <a href="#pricing" class="btn btn-outline-light btn-lg">Join Waitlist</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Customizer -->
+    <section id="models" class="customizer-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Customize Your Drive</h2>
+                    <p class="section-subtitle">Choose from our premium color palette and see your selection come to life.</p>
+                    
+                    <div class="color-options">
+                        <h4>Available Colors</h4>
+                        <div class="color-grid">
+                            <div class="color-option active" data-color="midnight-black" style="background: #1a1a1a;">
+                                <span>Midnight Black</span>
+                            </div>
+                            <div class="color-option" data-color="arctic-white" style="background: #ffffff; border: 1px solid #ddd;">
+                                <span>Arctic White</span>
+                            </div>
+                            <div class="color-option" data-color="cyber-silver" style="background: #c0c0c0;">
+                                <span>Cyber Silver</span>
+                            </div>
+                            <div class="color-option" data-color="electric-blue" style="background: #00D1FF;">
+                                <span>Electric Blue</span>
+                            </div>
+                            <div class="color-option" data-color="forest-green" style="background: #2d5016;">
+                                <span>Forest Green</span>
+                            </div>
+                            <div class="color-option" data-color="crimson-red" style="background: #dc143c;">
+                                <span>Crimson Red</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="car-display">
+                        <div class="car-model" id="carModel">
+                            <div class="car-body" style="background: #1a1a1a;">
+                                <div class="car-window"></div>
+                                <div class="car-wheels">
+                                    <div class="wheel"></div>
+                                    <div class="wheel"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="car-info">
+                            <h3 id="selectedColor">Midnight Black</h3>
+                            <p>Premium finish with advanced paint technology</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12">
+                    <h2 class="section-title">Why Choose NexusDrive</h2>
+                    <p class="section-subtitle">Cutting-edge technology meets sustainable mobility</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>400+ Mile Range</h4>
+                        <p>Advanced battery technology delivers exceptional range for your daily commute and weekend adventures.</p>
+                        <div class="feature-stat">400+ miles</div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-charging-station"></i>
+                        </div>
+                        <h4>15-Minute Charging</h4>
+                        <p>Ultra-fast charging capability gets you back on the road in minutes, not hours.</p>
+                        <div class="feature-stat">15 min</div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>Advanced Autopilot</h4>
+                        <p>State-of-the-art autonomous driving features for safer, more relaxed journeys.</p>
+                        <div class="feature-stat">Level 4</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12">
+                    <h2 class="section-title">How It Works</h2>
+                    <p class="section-subtitle">Getting started is simple and straightforward</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4>Choose Your Model</h4>
+                        <p>Browse our premium electric vehicle lineup and select the perfect model for your lifestyle.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4>Subscribe & Customize</h4>
+                        <p>Choose your subscription plan and customize your vehicle with our premium options.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4>Drive & Enjoy</h4>
+                        <p>Your vehicle is delivered to your door. Drive, enjoy, and upgrade anytime with no long-term commitment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12">
+                    <h2 class="section-title">What Our Members Say</h2>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-video">
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <h5>Sarah Chen</h5>
+                            <p>"The flexibility of NexusDrive is unmatched. I can upgrade to a different model whenever my needs change."</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-video">
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <h5>Marcus Johnson</h5>
+                            <p>"Finally, a car service that understands modern life. No maintenance worries, just pure driving pleasure."</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-video">
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <h5>Emily Rodriguez</h5>
+                            <p>"The autopilot features have transformed my daily commute. I arrive refreshed and ready for the day."</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12">
+                    <h2 class="section-title">Choose Your Plan</h2>
+                    <p class="section-subtitle">Flexible subscription options to fit your lifestyle</p>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Essential</h4>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">599</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 300+ mile range</li>
+                            <li><i class="fas fa-check"></i> Standard charging</li>
+                            <li><i class="fas fa-check"></i> Basic autopilot</li>
+                            <li><i class="fas fa-check"></i> 24/7 support</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary">Get Started</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h4>Premium</h4>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">799</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 400+ mile range</li>
+                            <li><i class="fas fa-check"></i> Ultra-fast charging</li>
+                            <li><i class="fas fa-check"></i> Advanced autopilot</li>
+                            <li><i class="fas fa-check"></i> Premium interior</li>
+                            <li><i class="fas fa-check"></i> Priority support</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Get Started</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Elite</h4>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">999</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 500+ mile range</li>
+                            <li><i class="fas fa-check"></i> Ultra-fast charging</li>
+                            <li><i class="fas fa-check"></i> Full autopilot</li>
+                            <li><i class="fas fa-check"></i> Luxury interior</li>
+                            <li><i class="fas fa-check"></i> Concierge service</li>
+                            <li><i class="fas fa-check"></i> Free upgrades</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    How does the subscription model work?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our subscription model allows you to drive premium electric vehicles without the commitment of ownership. You pay a monthly fee that includes the vehicle, insurance, maintenance, and charging. You can upgrade, downgrade, or cancel anytime with 30 days notice.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    What's included in the monthly subscription?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Your monthly subscription includes the vehicle, comprehensive insurance, routine maintenance, software updates, roadside assistance, and access to our charging network. The only additional costs are for excessive mileage or damage beyond normal wear and tear.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Can I change my vehicle model?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! You can upgrade or change your vehicle model at any time. Simply contact our concierge service, and we'll arrange for the swap. There may be a small fee for model changes, depending on your subscription tier.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    How long is the waitlist?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Currently, our waitlist is approximately 14 days. However, this can vary based on your location and preferred vehicle model. Premium and Elite subscribers receive priority access and typically experience shorter wait times.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <i class="fas fa-car-side"></i>
+                            <span>NexusDrive</span>
+                        </div>
+                        <p>Revolutionizing mobility with premium electric vehicles and flexible subscription plans. Join the future of driving today.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="footer-links">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h5>Company</h5>
+                                <ul>
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Careers</a></li>
+                                    <li><a href="#">Press</a></li>
+                                    <li><a href="#">Contact</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h5>Legal</h5>
+                                <ul>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                    <li><a href="#">Terms of Service</a></li>
+                                    <li><a href="#">Subscription Agreement</a></li>
+                                    <li><a href="#">Cookie Policy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p>&copy; 2025 NexusDrive. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer" class="highlight">RiverTheme</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
